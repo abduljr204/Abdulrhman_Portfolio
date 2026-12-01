@@ -1498,6 +1498,12 @@ span:hover {
 }
 
 
+/* Live website card: the image links out, so no zoom cursor */
+.site-project .featured-dashboard-image {
+    cursor: pointer;
+}
+
+
 .phone-figure {
     display: flex;
 
