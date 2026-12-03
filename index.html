@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet"
     >
 </head>
@@ -78,123 +78,110 @@
 
         <!-- HERO -->
 
-        <section class="hero" id="home">
+        <section class="hero2" id="home" aria-labelledby="hero-title">
 
-            <div class="container hero-grid">
+            <div class="hero2-card">
 
-                <div class="hero-content reveal">
+                <!-- Orange panel -->
+                <div class="hero2-main">
 
-                    <div class="status">
-                        <span class="status-dot" aria-hidden="true"></span>
-                        Open to Data Analyst &amp; BI roles in Canada
-                    </div>
-
-                    <h1 class="typing-name" aria-label="Abdulrhman BenHassan">
-
-                        <span id="firstName" aria-hidden="true">Abdulrhman</span>
-
-                        <span class="last-name-line" aria-hidden="true">
-                            <span id="lastName">BenHassan.</span>
-                            <span class="typing-cursor">|</span>
-                        </span>
-
-                    </h1>
-
-                    <p class="hero-role">
-                        Data Analyst | SQL, Power BI &amp; Excel | Web Developer
-                    </p>
-
-                    <p class="hero-description">
-                        I've worked as a data analyst at Libya's Ministry of
-                        Oil and Gas since 2024. I analyse industry and
-                        operational data and turn it into Power BI dashboards
-                        and reports that non-technical stakeholders can act on.
-                        My web development and UX background helps me make
-                        reports clear and easy to use.
-                    </p>
-
-                    <p class="hero-availability">
-                        Canadian citizen · No sponsorship required
-                    </p>
-
-                    <div class="hero-buttons">
-
-                        <a href="oil-price-dashboard.html" class="btn btn-primary">
-                            Read the dashboard case study
-                            <span aria-hidden="true">→</span>
-                        </a>
-
-                        <a
-                            href="assets/images/Abdulrhman_BenHassan_resume.pdf"
-                            class="btn btn-secondary"
-                            target="_blank"
-                            rel="noopener"
-                        >
-                            Résumé (PDF)
-                            <span aria-hidden="true">↗</span>
-                            <span class="sr-only">opens in a new tab</span>
-                        </a>
-
-                    </div>
-
-                    <ul class="hero-links" aria-label="Profiles and contact">
-                        <li>
-                            <a
-                                href="https://www.linkedin.com/in/abdulrhman-benhassn-a7552919a/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >LinkedIn</a>
-                        </li>
-                        <li>
-                            <a
-                                href="https://github.com/abduljr204"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >GitHub</a>
-                        </li>
-                        <li>
-                            <a href="mailto:benhassnabdulrhman@gmail.com">Email</a>
-                        </li>
-                    </ul>
-
-                </div>
-
-                <div class="hero-card reveal">
+                    <a href="#home" class="hero2-logo" aria-label="Abdulrhman BenHassan, home">
+                        <span class="hero2-mark" aria-hidden="true">AB.</span>
+                        <span class="hero2-logo-name">Abdulrhman BenHassan</span>
+                    </a>
 
                     <img
+                        class="hero2-photo"
                         src="assets/images/me.jpeg"
                         alt="Portrait of Abdulrhman BenHassan"
-                        class="hero-profile-image"
                         width="1280"
                         height="1042"
                     >
 
-                    <div class="hero-card-overlay"></div>
+                    <div class="hero2-copy">
 
-                    <div class="card-top" aria-hidden="true">
-                        <span>PROFILE</span>
-                        <span class="card-number">01</span>
+                        <p class="hero2-word" aria-hidden="true">Analyze</p>
+
+                        <h1 class="hero2-name" id="hero-title">Abdulrhman BenHassan</h1>
+
+                        <p class="hero2-role">
+                            Data Analyst · SQL, Power BI &amp; Excel · Web Developer
+                        </p>
+
+                        <div class="hero2-actions">
+                            <a href="#projects" class="hero2-btn">
+                                View work <span aria-hidden="true">↗</span>
+                            </a>
+                            <a
+                                href="assets/images/Abdulrhman_BenHassan_resume.pdf"
+                                class="hero2-btn hero2-btn-ghost"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                Résumé (PDF) <span aria-hidden="true">↗</span>
+                                <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </div>
+
                     </div>
 
-                    <div class="hero-card-bottom">
+                    <a href="#projects" class="hero2-proof">
+                        <span class="hero2-thumbs" aria-hidden="true">
+                            <span class="thumb-dashboard"></span>
+                            <span class="thumb-store"></span>
+                            <span class="thumb-fuel">⛽</span>
+                        </span>
+                        <span class="hero2-proof-text">
+                            <strong>3 selected projects</strong>
+                            Power BI · E-commerce · UX
+                        </span>
+                    </a>
 
-                        <div>
-                            <small>BASED IN</small>
-                            <p>Canada &amp; Libya</p>
+                </div>
+
+
+                <!-- White panel -->
+                <div class="hero2-side">
+
+                    <nav class="hero2-nav" aria-label="Hero">
+                        <a href="#projects">Work</a>
+                        <a href="#about">About</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#contact">Contact</a>
+                    </nav>
+
+                    <div class="hero2-open">
+                        <p class="hero2-label">Open to <span aria-hidden="true">●</span></p>
+                        <p class="hero2-open-title">Data Analyst &amp; BI roles in Canada</p>
+                        <p class="hero2-open-note">Canadian citizen · No sponsorship needed</p>
+
+                        <ul class="hero2-links" aria-label="Profiles and email">
+                            <li><a href="https://www.linkedin.com/in/abdulrhman-benhassn-a7552919a/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+                            <li><a href="https://github.com/abduljr204" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
+                            <li><a href="mailto:benhassnabdulrhman@gmail.com">Email</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="hero2-now">
+                        <p class="hero2-label">Currently</p>
+                        <p class="hero2-now-text">
+                            Data analyst at Libya's Ministry of Oil and Gas since
+                            2024, turning industry data into Power BI dashboards
+                            and reports.
+                        </p>
+                        <div class="hero2-now-foot">
+                            <img src="assets/images/me.jpeg" alt="" class="hero2-avatar">
+                            <span>
+                                <strong>Abdulrhman</strong>
+                                Canada &amp; Libya
+                            </span>
+                            <a href="#experience" class="hero2-now-link" aria-label="See my experience">↗</a>
                         </div>
-
-                        <div>
-                            <small>FOCUS</small>
-                            <p>Data analysis &amp; web development</p>
-                        </div>
-
                     </div>
 
                 </div>
 
             </div>
-
-            <div class="hero-line"></div>
 
         </section>
 

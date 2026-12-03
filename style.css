@@ -12,8 +12,8 @@
     --dark: #111111;
     --dark-secondary: #171717;
 
-    --accent: #dfff00;
-    --accent-dark: #566200;
+    --accent: #ff6a13;
+    --accent-dark: #b34700;
     --heading-soft: #6b6b6b;
     --on-dark-soft: #8f8f8f;
     --draft: #c2185b;
@@ -2228,3 +2228,476 @@ span:hover {
 
 }
 
+
+
+
+/* ========================================
+   HERO (orange panel + white side panel)
+======================================== */
+
+.hero2 {
+    padding: 16px;
+    background: #111;
+}
+
+.hero2-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
+    min-height: min(calc(100vh - 32px), 900px);
+    min-height: min(calc(100svh - 32px), 900px);
+    overflow: hidden;
+    border-radius: 28px;
+    background: #fbfaf7;
+}
+
+
+/* ORANGE PANEL */
+
+.hero2-main {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+    min-height: 640px;
+    padding: 30px 40px 34px;
+    overflow: hidden;
+    color: #fff;
+    background:
+        radial-gradient(circle at 64% 46%, #ffa04a 0%, #ff7a1a 24%, #f05f0e 50%, #c9450a 78%, #9e3507 100%);
+}
+
+/* Soft rings behind the portrait */
+.hero2-main::before,
+.hero2-main::after {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero2-main::before {
+    width: 74vmin;
+    height: 74vmin;
+    left: 64%;
+    top: 46%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 180, 110, 0.22);
+}
+
+.hero2-main::after {
+    width: 112vmin;
+    height: 112vmin;
+    left: 64%;
+    top: 46%;
+    transform: translate(-50%, -50%);
+    border: 1px solid rgba(255, 225, 190, 0.22);
+}
+
+.hero2-logo {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    color: #fff;
+}
+
+.hero2-mark {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.hero2-logo-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+/* Portrait: the black-and-white photo is blended into the orange */
+.hero2-photo {
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    bottom: 0;
+    width: 64%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 58% 38%;
+    filter: grayscale(1) contrast(1.3) brightness(1.12);
+    mix-blend-mode: multiply;
+    -webkit-mask-image: radial-gradient(ellipse 54% 68% at 55% 62%, #000 50%, transparent 80%);
+    mask-image: radial-gradient(ellipse 54% 68% at 55% 62%, #000 50%, transparent 80%);
+}
+
+.hero2-copy {
+    position: relative;
+    z-index: 2;
+    max-width: 640px;
+}
+
+.hero2-word {
+    margin-left: -6px;
+    font-family: "Bebas Neue", "Arial Narrow", sans-serif;
+    font-size: clamp(6.5rem, 15vw, 14.5rem);
+    line-height: 0.82;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    color: #fff6ec;
+}
+
+.hero2-name {
+    margin-top: 22px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(1.6rem, 2.4vw, 2.2rem);
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+}
+
+.hero2-role {
+    margin-top: 8px;
+    max-width: 30em;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 1.02rem;
+}
+
+.hero2-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.hero2-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 0 24px;
+    border: 1.5px solid #fff;
+    border-radius: 100px;
+    background: #fff;
+    color: #1a1a1a;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.hero2-btn:hover {
+    transform: translateY(-2px);
+    background: #111;
+    border-color: #111;
+    color: #fff;
+}
+
+.hero2-btn-ghost {
+    background: transparent;
+    color: #fff;
+}
+
+.hero2-btn:focus-visible,
+.hero2-proof:focus-visible,
+.hero2-now-link:focus-visible {
+    outline-color: #fff;
+    border-radius: 100px;
+}
+
+.hero2-proof {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    width: fit-content;
+    color: #fff;
+}
+
+.hero2-thumbs {
+    display: flex;
+}
+
+.hero2-thumbs > span {
+    width: 46px;
+    height: 46px;
+    border: 3px solid #f05f0e;
+    border-radius: 50%;
+    background-color: #fff;
+    background-repeat: no-repeat;
+}
+
+.hero2-thumbs > * + * {
+    margin-left: -12px;
+}
+
+/* Zoomed-in crops: the dashboard's KPI cards and the store's crest */
+.thumb-dashboard {
+    background-image: url("assets/images/oil-price-dashboard.png");
+    background-size: 640% auto;
+    background-position: 14% 10%;
+}
+
+.thumb-store {
+    background-color: #000 !important;
+    background-image: url("assets/images/obixivault-site.jpg");
+    background-size: 330% auto;
+    background-position: 75% 52%;
+}
+
+.hero2-thumbs .thumb-fuel {
+    display: grid;
+    place-items: center;
+    background: #111;
+    font-size: 1.1rem;
+}
+
+.hero2-proof-text {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.hero2-proof-text strong {
+    display: block;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+
+/* WHITE SIDE PANEL */
+
+.hero2-side {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px 32px 32px;
+    color: #111;
+}
+
+.hero2-nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 18px;
+    padding-top: 6px;
+}
+
+.hero2-nav a {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.hero2-nav a:hover {
+    color: var(--accent-dark);
+}
+
+.hero2-open {
+    margin-top: auto;
+}
+
+.hero2-label {
+    color: var(--accent-dark);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero2-label span {
+    color: #22a559;
+    font-size: 0.6rem;
+    vertical-align: 2px;
+}
+
+.hero2-open-title {
+    margin-top: 10px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.85rem;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.hero2-open-note {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.hero2-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    margin-top: 18px;
+    list-style: none;
+}
+
+.hero2-links a {
+    display: inline-block;
+    padding: 6px 0;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.hero2-links a:hover {
+    color: var(--accent-dark);
+}
+
+.hero2-now {
+    padding: 20px;
+    border-radius: 20px;
+    background: #f0ede6;
+}
+
+.hero2-now-text {
+    margin-top: 10px;
+    font-size: 0.92rem;
+    line-height: 1.55;
+}
+
+.hero2-now-foot {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.hero2-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 58% 40%;
+    filter: grayscale(1);
+}
+
+.hero2-now-foot span {
+    font-size: 0.78rem;
+    line-height: 1.35;
+    color: var(--muted);
+}
+
+.hero2-now-foot strong {
+    display: block;
+    color: #111;
+    font-size: 0.85rem;
+}
+
+.hero2-now-link {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #111;
+    font-weight: 700;
+    transition: transform 0.25s ease;
+}
+
+.hero2-now-link:hover {
+    transform: rotate(45deg);
+}
+
+
+/* The main header waits above the page until the visitor scrolls past
+   the hero, whose own navigation does its job on large screens */
+
+.header {
+    transition: transform 0.35s ease, box-shadow 0.3s ease;
+}
+
+@media (min-width: 901px) {
+
+    .header.is-tucked {
+        transform: translateY(-100%);
+    }
+
+    .header.is-tucked:focus-within {
+        transform: none;
+    }
+
+    html:not(.js) .hero2 {
+        padding-top: 96px;
+    }
+}
+
+
+/* TABLET + PHONE */
+
+@media (max-width: 900px) {
+
+    .hero2 {
+        padding: 92px 10px 10px;
+    }
+
+    .hero2-card {
+        grid-template-columns: 1fr;
+        border-radius: 22px;
+    }
+
+    .hero2-main {
+        min-height: 600px;
+        padding: 24px 22px 26px;
+    }
+
+    .hero2-logo {
+        display: none;
+    }
+
+    .hero2-photo {
+        width: 100%;
+        height: 72%;
+        object-position: 58% 30%;
+        -webkit-mask-image: radial-gradient(ellipse 70% 72% at 58% 62%, #000 48%, transparent 80%);
+        mask-image: radial-gradient(ellipse 70% 72% at 58% 62%, #000 48%, transparent 80%);
+    }
+
+    .hero2-word {
+        font-size: clamp(5.5rem, 26vw, 9rem);
+    }
+
+    .hero2-side {
+        gap: 24px;
+        padding: 26px 22px 22px;
+    }
+
+    .hero2-nav {
+        display: none;
+    }
+
+    .hero2-open-title {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero2-name {
+        margin-top: 14px;
+    }
+
+    .hero2-actions .hero2-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 0 16px;
+    }
+}
+
+
+/* Long certificate link: wrap instead of overflowing on phones */
+.education-card {
+    overflow-wrap: anywhere;
+}

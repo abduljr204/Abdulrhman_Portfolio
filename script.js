@@ -39,6 +39,19 @@ if (header) {
     });
 }
 
+// On large screens the hero has its own navigation, so the main header
+// stays tucked away until the visitor scrolls past the hero.
+const heroPanel = document.querySelector(".hero2");
+
+if (header && heroPanel && "IntersectionObserver" in window) {
+    const tuckObserver = new IntersectionObserver(
+        ([entry]) => header.classList.toggle("is-tucked", entry.isIntersecting),
+        { rootMargin: "-90px 0px 0px 0px" }
+    );
+
+    tuckObserver.observe(heroPanel);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
     const revealElements = document.querySelectorAll(".reveal");
     const revealImmediately = () => {
